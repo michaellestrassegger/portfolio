@@ -225,7 +225,6 @@ p {
   display: inline-block;
   padding: 13px 24px;
   border-radius: 50px;
-  font-weight: 650;
   transition:
     transform var(--transition),
     box-shadow var(--transition),
@@ -235,6 +234,7 @@ p {
 .button-primary {
   color: var(--white);
   background: var(--gradient);
+  font-weight: 500;
   box-shadow: 0 5px 16px rgba(57, 143, 193, 0.2);
 }
 
@@ -242,6 +242,7 @@ p {
   color: var(--dark-blue);
   background: var(--light-gradient);
   border: 1px solid var(--glass-border);
+  font-weight: 650;
 }
 
 .button-primary:hover,
