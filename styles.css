@@ -233,6 +233,7 @@ p {
 
 .button-primary {
   box-shadow: 0 5px 16px rgba(57, 143, 193, 0.2);
+  background: var(--light-blue);
 }
 
 .button-secondary {
