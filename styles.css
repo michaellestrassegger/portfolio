@@ -132,7 +132,7 @@ a {
   text-align: left;
 }
 
-.content-container p {
+.content-container p ul {
   max-width: 850px;
   color: var(--muted);
   font-size: 1.05rem;
@@ -348,7 +348,7 @@ p {
   padding: 25px;
 }
 
-.project-content p {
+.project-content p ul {
   color: var(--muted);
 }
 
